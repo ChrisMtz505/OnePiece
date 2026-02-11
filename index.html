@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nuestra Aventura</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="bgMusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="sea"></div>
+    <h1>🏴‍☠️ Nuestra Gran Aventura</h1>
+    <p>Hay viajes que comienzan con un mapa… y otros con una mirada.</p>
+    <button onclick="startAdventure()">Comenzar la Aventura</button>
+</section>
+
+<!-- HISTORIA -->
+<section class="map-section">
+    <h2>📜 La Historia</h2>
+    <p id="pirateText"></p>
+    <button onclick="showWanted()">Ver Recompensa</button>
+</section>
+
+<!-- WANTED -->
+<section class="wanted-section">
+    <div class="wanted">
+        <h2>WANTED</h2>
+        <img src="Ella4.jpeg">
+        <h3>La Dueña de mi Corazón</h3>
+        <p>Recompensa: Amor infinito 💛</p>
+    </div>
+    <button onclick="openChest()">Abrir el Cofre</button>
+</section>
+
+<!-- FINAL TESORO -->
+<section class="final-section">
+    <div class="particles"></div>
+
+    <div class="flag-container">
+    <img src="Bandera Luffy.jpg" id="luffyFlag" class="flag">
+</div>
+
+<h2 id="onePieceText" class="hidden-text"></h2>
+
+
+    <div class="collage">
+        <img src="Ella.jpeg">
+        <img src="Ella2.jpeg">
+        <img src="Ella3.jpeg">
+        <img src="Ella4.jpeg">
+        <img src="Ella5.jpeg">
+        <img src="Ella6.jpeg">
+    </div>
+
+    <h3 style="margin-top:30px;">Gracias por ser mi mejor aventura ❤️</h3>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
